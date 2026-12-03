@@ -29,6 +29,7 @@ steps:
       repo: quay.io/fivium/dmda
       tags:
         - ${DRONE_BRANCH//\//-}-${DRONE_BUILD_NUMBER}
+        - &{DRONE_COMMIT}.${DRONE_BUILD_NUMBER}
       config:
         from_secret: docker_config_json
     when:

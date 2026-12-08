@@ -66,7 +66,7 @@ steps:
     settings:
       chart_name: dmda
       chart_version: 0.${DRONE_BUILD_NUMBER}.0
-      app_version: master-auto-${DRONE_BUILD_NUMBER}
+      app_version: ${DRONE_COMMIT}.${DRONE_BUILD_NUMBER}
     environment:
       AWS_ACCESS_KEY_ID: AKIA4K4CXHTZ7KAUZJWL
       AWS_SECRET_ACCESS_KEY:

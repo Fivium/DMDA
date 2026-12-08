@@ -29,7 +29,6 @@ steps:
       repo: quay.io/fivium/dmda
       tags:
         - ${DRONE_BRANCH//\//-}-${DRONE_BUILD_NUMBER}
-        - ${DRONE_COMMIT}.${DRONE_BUILD_NUMBER}
       config:
         from_secret: docker_config_json
     when:
@@ -48,6 +47,7 @@ steps:
       repo: fivium-app/dmda
       tags:
         - ${DRONE_BRANCH//\//-}-${DRONE_BUILD_NUMBER}
+        - ${DRONE_COMMIT}.${DRONE_BUILD_NUMBER}
       access_key: AKIA4K4CXHTZ7KAUZJWL
       secret_key:
         from_secret: aws_secret_key
